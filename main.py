@@ -2,8 +2,10 @@
 from pathlib import Path
 import os
 
-# ponytail: one static line; no generator needed
-LINE = "Our manager scheduled a meeting to decide if meetings could be emails, then sent the decision by meeting invite."
+# ponytail: one static line; no generator needed.
+# Revision 2: the meeting-to-decide-about-meetings premise stays, wording tightened
+# so the twist lands in one breath and reads like an overheard break-room line.
+LINE = "We scheduled a meeting to decide if meetings should be emails, then announced the verdict in another meeting."
 
 def entry_path() -> Path:
     return Path(os.environ.get("ENTRY_OUT", "/output/entry.txt"))
