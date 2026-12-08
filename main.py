@@ -3,8 +3,8 @@ from pathlib import Path
 import os
 
 # ponytail: one static line; no generator needed.
-# Revision 2: the meeting-to-decide-about-meetings premise stays, wording tightened
-# so the twist lands in one breath and reads like an overheard break-room line.
+# Revision 3: keep the meeting-about-meetings premise, shorten the setup so the
+# punch is the verdict arriving in yet another meeting. Tested at 109 bytes.
 LINE = "We scheduled a meeting to decide if meetings should be emails, then announced the verdict in another meeting."
 
 def entry_path() -> Path:
